@@ -1,0 +1,6 @@
+@EfCoreExample.Http_HostAddress = http://localhost:5049
+
+GET {{EfCoreExample.Http_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

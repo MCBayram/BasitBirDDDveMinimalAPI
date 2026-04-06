@@ -1,0 +1,10 @@
+{
+  "version": 2,
+  "dgSpecHash": "VDhqwoZFdbo=",
+  "success": true,
+  "projectFilePath": "C:\\Users\\Administrator\\Downloads\\EfCoreExample\\EfCoreExample.Application\\EfCoreExample.Application.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\Administrator\\.nuget\\packages\\microsoft.extensions.dependencyinjection.abstractions\\10.0.5\\microsoft.extensions.dependencyinjection.abstractions.10.0.5.nupkg.sha512"
+  ],
+  "logs": []
+}

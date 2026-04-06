@@ -1,0 +1,14 @@
+# Derleme çıktıları (Build outputs)
+bin/
+obj/
+
+# Visual Studio'nun oluşturduğu gizli klasörler
+.vs/
+*.user
+*.suo
+
+# Yayınlama (Publish) klasörleri
+publish/
+
+# Ayar dosyaları (Eğer içinde şifre vs. varsa)
+appsettings.Development.json
